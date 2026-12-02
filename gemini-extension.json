@@ -1,0 +1,13 @@
+{
+  "name": "giky-api-visual-planner",
+  "version": "0.1.0",
+  "description": "Inspect live Giky API image and video configurations, then plan and quote creative production workflows. https://gikyapi.com/",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "giky-api": {
+      "httpUrl": "https://gikyapi.com/mcp",
+      "includeTools": ["list_models", "get_model"],
+      "timeout": 15000
+    }
+  }
+}
